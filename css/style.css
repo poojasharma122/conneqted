@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Basic&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    word-break: break-word;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    font-family: "Poppins", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+    font-family: "Poppins", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+    max-width: 1672px;
+}
+
+.text_theme {
+    color: white;
+}
+
+.text_white {
+    color: #fff;
+}
+
+
+.title {
+    font-size: 64px;
+    font-weight: 300;
+    color: #1a1a1a;
+    text-align: center;
+}
+
+.option-box {
+    position: relative;
+    border-radius: 4px;
+    padding: 16px;
+    cursor: pointer;
+    transition: 0.25s;
+    background: #fff;
+    color: #323248;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #dcdce8;
+    font-weight: 300;
+    font-size: 24px;
+}
+
+/* Hover */
+.option-box:hover {
+    border-color: #b4b4ff;
+    /* box-shadow: 0 0 12px rgba(106, 17, 203, 0.15); */
+}
+
+/* ============================
+    ACTIVE → Gradient Border
+=============================== */
+.option-box.active::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    /* border thickness */
+    border-radius: inherit;
+    background: linear-gradient(to right,
+            rgba(68, 93, 244, 1),
+            rgba(218, 88, 112, 1));
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+/* ACTIVE → Gradient Text */
+.option-box.active {
+    border-color: transparent;
+    background: #f3edff;
+    font-weight: 300;
+    font-size: 24px;
+    color: transparent;
+    background-image: linear-gradient(to right,
+            rgba(68, 93, 244, 1),
+            rgba(218, 88, 112, 1));
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Hide default radio */
+/* Remove default radio look */
+.option-box input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+
+    /* Normal border (light grey like your UI) */
+    border: 2px solid #d0d0e0;
+    background: #fff;
+    
+}
+
+/* Inner white circle */
+.option-box input[type="radio"]::after {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    background: #fff;
+    border-radius: 50%;
+    transition: 0.25s;
+    
+}
+
+/* When checked = gradient outer ring */
+.option-box input[type="radio"]:checked {
+    border: 3px solid transparent;
+    background-image: linear-gradient(#fff, #fff),
+        linear-gradient(135deg, #445df4, #da5870);
+    background-origin: border-box;
+    background-clip: content-box, border-box;
+    padding: 2px;
+}
+
+/* When checked = inner circle gradient */
+.option-box input[type="radio"]:checked::after {
+    /* background: linear-gradient(135deg, #445df4, #da5870); */
+}
+
+
+
+.options-div {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+    width: 100%;
+}
+.label-div{
+    width: 100%;
+}
+
+
+
+
+
+
+
+.house-img {
+    width: 100%;
+    max-width: 900px;
+}
+
+.next-btn {
+    background: linear-gradient(90deg, #472be7, #fc2598);
+    border: none;
+    padding: 12px 40px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 1.2rem;
+    transition: 0.25s;
+    width: 100%;
+    /* margin: 0 auto; */
+    max-width: 148px;
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    max-height: 72px;
+    font-weight: 300;
+    font-size: 24px;
+    margin-top: 44px !important;
+}
+
+.next-btn:hover {
+    filter: brightness(1.12);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(106, 17, 203, 0.3);
+}
